@@ -1,0 +1,16 @@
+Welcome to the testProject wiki!
+
+1、创建一个Project
+python $django_path\django-admin.py startproject mysite
+
+2、创建一个app
+python manage.py startapp blog
+
+3、初始化admin后台数据库
+python manage.py migrate
+
+4、启动服务
+python manage.py runserver
+
+5、打开系统
+http://localhost:8000/
